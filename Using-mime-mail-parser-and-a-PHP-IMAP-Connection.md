@@ -5,7 +5,7 @@ function getdata($host, $login, $password, $savedirpath, $deleteMail = false)
     {
         $savedirpath = str_replace('\\', '/', $savedirpath);
         
-    if (substr($savedirpath, strlen($savedirpath) - 1) != '/') {
+        if (substr($savedirpath, strlen($savedirpath) - 1) != '/') {
             $savedirpath .= '/';
         }
 
