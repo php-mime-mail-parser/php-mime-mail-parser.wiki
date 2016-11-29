@@ -50,4 +50,5 @@ function getdata($host, $login, $password, $savedirpath, $deleteMail = false)
             imap_expunge($mbox);
         }
         imap_close($mbox);
-    }```
+    }
+```
