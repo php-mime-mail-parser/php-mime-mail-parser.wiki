@@ -1,4 +1,4 @@
-For those wondering how to link up your IMAP connection to this mail parser, I have one possible solution. I hope the code below helps those that are trying to figure that out. Sorry about the formatting, was having trouble making it work.
+For those wondering how to link up your IMAP connection to this mail parser, I have one possible solution. I hope the code below helps those that are trying to figure that out.
 
 ```php    
 function getdata($host, $login, $password, $savedirpath, $deleteMail = false)
